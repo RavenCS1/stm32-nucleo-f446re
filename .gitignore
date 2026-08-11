@@ -1,0 +1,15 @@
+# Build output
+Debug/
+Release/
+
+# STM32CubeIDE
+.settings/
+.metadata
+*.launch
+
+# Generated HAL drivers (regenerable from .ioc via STM32CubeMX)
+Drivers/
+
+# OS files
+.DS_Store
+Thumbs.db
